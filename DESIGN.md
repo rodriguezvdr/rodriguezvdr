@@ -1,0 +1,261 @@
+---
+name: RODRIGUEZVDR
+colors:
+  fundo: "#071120"
+  superficie: "#0B1B31"
+  superficie-2: "#0E2340"
+  superficie-3: "#122A4D"
+  rebaixo: "#081426"
+  tinta: "#EDF3FB"
+  tinta-2: "#A9BCD4"
+  tinta-3: "#8CA2BD"
+  linha: "#1E3A5C"
+  linha-forte: "#2C4F7A"
+  rua: "#24466E"
+  acao: "#3B82FF"
+  acao-texto: "#8AB4FF"
+  acao-no-papel: "#2F7CF6"
+  papel: "#FFFFFF"
+  ok: "#34D399"
+  pin: "#EA4335"
+  whats: "#15803D"
+  whats-hover: "#166534"
+---
+
+# Design System: RODRIGUEZVDR
+
+Site de uma página (`index.html`) de Matheus Rodrigues: criação de sites e
+cadastro no Google Meu Negócio. Publicado no Cloudflare Pages (push na `main`
+faz o deploy). Este arquivo é a lei do visual: onde o código diverge, a regra
+daqui ganha e a tela é ajustada.
+
+## 1. Atmosfera (o mundo)
+
+- **Material:** mapa à noite. Superfícies azul-noite em degraus, quarteirões e
+  ruas de mapa como forma do mundo (hero, costura entre seções).
+- **Luz e profundidade:** só borda de 1px. Sem sombra, sem gradiente, sem glow,
+  sem blur, sem vidro (`backdrop-filter`).
+- **Cor de ação:** um azul (`--acao`). O VDR do nome é a única massa grande
+  nessa cor. O verde do botão WhatsApp é a única outra cor cheia da página.
+- **Voz da letra:** só Montserrat. Black (900) nos títulos e no nome, 700 em
+  subtítulo, 400–600 no texto.
+
+Travas: mundo único azul-noite (não existe tema claro), nenhum gradiente,
+nenhum glow, nenhum blur, nenhuma segunda família de fonte.
+
+Temas: um só (`color-scheme: dark`). Claro e escuro renderizam idêntico, de
+propósito: o mundo não é "claro invertido".
+
+## 2. Cores e papéis
+
+Use sempre o token. Hex solto só no "G" do Google (marca) e no preenchimento
+branco do ícone de site.
+
+| Token | Valor | Papel |
+|---|---|---|
+| `--fundo` | `#071120` | fundo da página |
+| `--superficie` / `-2` / `-3` | `#0B1B31` / `#0E2340` / `#122A4D` | degraus de superfície |
+| `--rebaixo` | `#081426` | miolo rebaixado (demonstração do site) |
+| `--tinta` / `-2` / `-3` | `#EDF3FB` / `#A9BCD4` / `#8CA2BD` | texto principal, apoio, metadado |
+| `--linha` / `--linha-forte` | `#1E3A5C` / `#2C4F7A` | borda de 1px (é a "luz" do mundo) |
+| `--rua` | `#24466E` | ruas do mapa |
+| `--acao` | `#3B82FF` | VDR, botão azul da demonstração |
+| `--acao-texto` | `#8AB4FF` | texto e ícone na cor de ação sobre escuro |
+| `--acao-no-papel` | `#2F7CF6` | ícone azul dentro das caixas brancas dos serviços |
+| `--papel` | `#FFFFFF` | caixas brancas de 56px dos serviços, furo do pin |
+| `--ok` | `#34D399` | só estado: "Disponível para projetos", parque do mapa |
+| `--pin` | `#EA4335` | só o pin do mapa e o selo "Aparecer no mapa" |
+| `--whats` / `-hover` | `#15803D` / `#166534` | só o botão "Chamar no WhatsApp" (branco sobre ele passa de 4,5:1) |
+
+## 3. Tipografia
+
+- **Montserrat Black (900)**, tracking −0,02em: nome, títulos de seção, h1.
+- **Montserrat 700:** h3, rótulos de lista. **400–600:** texto corrido.
+- Escala 1,25 a partir de 16px: 13 · 16 · 20 · 25 · 31 · 39 · 49 · 61 · 76.
+  Hoje usados: rótulo 13, corpo 16, h3 20 (bio 20), h1 25, h2 31, h2 final 39,
+  nome 76 (máx.).
+- Rótulo 13px maiúsculo com tracking +0,06em. Números com `tabular-nums`.
+- Celular compacto (≤820px): rótulo 12, corpo 13, h3 15, h1 20, h2 25, bio 16.
+  Esses 12–13px nas listas de duas colunas são exceção consciente: a regra do
+  projeto é manter o layout do celular igual ao do desktop, sem empilhar.
+
+## 4. Componentes
+
+- **Botão WhatsApp:** verde, 56px de altura (48px no celular), raio 8px,
+  só visual (sem link e sem número de telefone). Hover sobe 1px em 120–160ms,
+  `:active` encolhe para 0,98. Nada pulsando.
+- **Caixa de ícone de serviço:** branca, 56px, raio 12px, borda `--linha-forte`.
+  Padrão dos dois serviços. Ícones das listas ficam soltos, sem caixa.
+- **Painel / spec:** borda de 1px, raio 12px, fundo `--superficie`. Nunca card
+  dentro de card.
+- **Selo:** pílula, borda 1px.
+- **Chip numerado de seção:** 13px, borda `--linha-forte`, raio 8px; senta
+  sobre a linha de cima da seção (a costura).
+- **Foco:** anel de 2px em `--acao-texto`, offset 2px.
+
+## 5. Layout
+
+- Contêiner 1024px, margem lateral 24px (16px no celular).
+- Espaço: base 8px (`--e1` a `--e12`). 4px só dentro de componente pequeno.
+- Grade 12. Arranjos usados: 8/4 e 7/5 no desktop como referência para novas
+  seções; as seções atuais usam 6/6 (serviços, valem o mesmo), linhas de
+  tabela (benefícios), 3 colunas em escada (etapas) e 4/8 (sobre).
+- Raios: controle 8px, card/painel 12px, pílula 999px.
+- Movimento: ver 6.9.
+
+## 6. Regras daqui pra frente
+
+### 6.1 Moldura igual em toda seção
+Chip numerado sobre a linha + título (Black, ponto final na cor de ação) + uma
+linha de apoio à direita (some no celular).
+
+### 6.2 Miolo diferente em cada seção
+Nunca repetir a forma da seção anterior.
+
+### 6.3 Ritmo
+Padding vertical por seção (desktop): hero 40/64 · serviços 80 · benefícios
+56 · como funciona 72 · sobre 64 · final 96. Celular: 24/48 · 56 · 40 · 48 ·
+48 · 64. Nunca todas iguais.
+
+### 6.4 Um bloco cheio por tela
+O único bloco cheio na página é o botão verde. Superfícies só com borda.
+
+### 6.5 Imagem e ícones
+Foto real do Matheus (embutida, duas versões da mesma foto: avatar 288px e
+retrato 640px). Ícones de traço uniforme (1,8–1,9). Proibido emoji como ícone.
+Mapa com pin no hero fica.
+
+### 6.6 Pouco texto e sem promessa
+Nada de promessa de resultado, nada de número inventado (anos de experiência,
+porcentagem de buscas, nota de avaliação, quantidade de clientes). A bio é
+fixa e não muda:
+"Trabalho com criação de sites e cadastro no Google Meu Negócio. Crio o site
+da sua empresa e deixo seu perfil completo para ela aparecer no mapa e ser
+mais vista quando alguém buscar pelo seu serviço."
+
+### 6.7 Conteúdo que não muda
+- Nome só **RODRIGUEZVDR**, sem símbolo, Montserrat Black, VDR em azul.
+- Serviços são só dois: **Criação de Sites** e **Google Meu Negócio**
+  (cadastro, otimização, correções).
+- A sigla em inglês de "otimização para buscas" não aparece em nenhum lugar do
+  site (nem no texto, nem no `title`, nem nas meta tags).
+- Botão "Chamar no WhatsApp": só visual, sem número, sem link.
+
+### 6.8 Estrutura dominante de cada seção
+
+| Seção | Estrutura dominante | Por quê |
+|---|---|---|
+| Hero | Prontuário: nome gigante, linha com foto + título + status, bio, botão, e a demonstração site + mapa com pin | em 5 segundos a pessoa vê quem é, o que faz e como fica na prática; o único peso 1 da página |
+| 01 Serviços | Especificação em duas colunas (tabela de ficha técnica) | são exatamente dois serviços com a mesma anatomia; a tabela deixa comparar sem virar três cards iguais |
+| 02 Benefícios | Extrato numerado em linhas (número, ícone, título, texto) | benefício é lista de itens que se leem em sequência; lista é lista, não grade de cards |
+| 03 Como funciona | Escada: nós numerados ligados por linha que desce a cada etapa | o processo tem ordem e avança; a escada mostra progresso e rima com as ruas do mapa |
+| 04 Sobre | Retrato + ficha | pessoa real com foto real; é o capítulo de confiança |
+| Final | Chamada única centrada | fecha a página com uma frase, uma linha e um botão; é o único bloco centrado |
+
+Costura: o chip numerado senta sobre a linha de cada seção (marcador de mapa).
+Não usar linha cinza solta nem troca seca de fundo como única ligação.
+
+### 6.9 Animação de rolagem (exceção pedida pelo dono do site)
+A skill cara-propria desaconselha "tudo com fade-up". Aqui o dono pediu
+expressamente um site "meio animado", então vale esta regra e só esta:
+
+- Cada seção, título, texto, card, ícone, imagem e botão aparece com fade +
+  subida de 14px (`opacity` + `translate`, 450ms, `cubic-bezier(.2,.8,.2,1)`).
+- `IntersectionObserver` (threshold 0,12; margem inferior de 6%), uma vez por
+  elemento, depois `unobserve`.
+- Itens que entram juntos aparecem em sequência, 70ms entre eles, no máximo
+  490ms de atraso.
+- Só `opacity` e `translate`. Nada de `width`, `height`, `top`, `left`. Nada
+  de animação infinita.
+- Segurança: sem JavaScript, sem `IntersectionObserver` ou com
+  `prefers-reduced-motion: reduce`, nada é escondido (o CSS só esconde sob
+  `html.anim`, que o JS liga). Se o observador não disparar em 2,5s, ou se o
+  script der erro, tudo é mostrado. Ao terminar, as classes de animação saem
+  do elemento.
+- Novo elemento que deva animar: incluir o seletor na lista do script.
+
+### 6.10 Acessibilidade e responsivo
+AA (4,5:1 texto, 3:1 elemento grande); alvo de toque ≥ 44px (CTA ≥ 48px);
+funciona a 360px sem rolagem horizontal; foco visível; todo `img` com `alt`,
+`width` e `height`; `prefers-reduced-motion` respeitado.
+
+### 6.11 Arquivos e hospedagem
+- O arquivo `_headers` aplica `Content-Type: text/html; charset=utf-8` em
+  `/*`. Não mexer nele. Consequência: qualquer arquivo separado (imagem, CSS,
+  JS) seria servido como HTML. Por isso CSS, JS, SVG e fotos ficam embutidos
+  no `index.html`. Não criar arquivos de imagem ou script ao lado.
+- Este `DESIGN.md` é publicado junto (fica acessível em `/DESIGN.md`). Não
+  colocar segredo, senha, token ou caminho de máquina aqui.
+
+## 7. Lista anti-IA aplicada
+
+Auditoria do `index.html` contra `referencias/10-anti-ia.md`, em ordem de dano.
+Já estava bom e foi mantido: fonte única Montserrat com Black nos títulos,
+paleta azul-noite sem roxo, foto real, nenhum emoji como ícone, nenhum
+carrossel, cabeçalho de 64px, nenhum `backdrop-filter`, nenhum `transition:
+all`, `h1` único, `alt` e dimensões nas imagens.
+
+Corrigido:
+
+1. **Gradiente:** removido o fundo de pontos em `radial-gradient` da chamada
+   final.
+2. **Glow e pulsação:** o ponto de status pulsava com anel de `box-shadow`
+   (agora é estático, com borda); o botão verde pulava sem parar; o pin
+   flutuava sem parar; a "sombra" do pin foi removida. Zero animação infinita.
+3. **Hover que cresce:** o botão crescia 103% no hover; agora sobe 1px.
+4. **Card dentro de card:** a ficha do hero tinha borda e dentro dela os
+   painéis da demonstração e o cartão do mapa; a ficha agora é só linhas de 1px.
+5. **Ícone em quadradinho em cada item:** benefícios, etapas, lista de
+   serviços e chamada final tinham ícones em caixas; ficaram soltos. Só as
+   caixas brancas de 56px dos serviços permanecem (regra do projeto). O trio
+   de ícones "+" da chamada final saiu.
+6. **Passo 1-2-3 em fila de ícones:** "Como funciona" virou escada com nós
+   numerados.
+7. **Mesmo padding em todas as seções:** ritmo 3×/1×/2×/1,5×/3× (6.3).
+8. **Linha cinza e fundo alternando como costura:** chip numerado sobre a
+   linha (6.8).
+9. **Hex solto no componente:** tudo em tokens; mapa SVG e ícones passaram a
+   usar `var()` e `currentColor`. Bolinhas de janela vermelho/amarelo/verde
+   da demonstração viraram neutras.
+10. **Cor de estado fora de estado:** estrelas amarelas de avaliação
+    inventada no cartão do mapa removidas.
+11. **Contraste:** texto branco no verde do botão era 2,57:1, agora acima de
+    4,5:1; metadado `--tinta-3` clareado (era 4,37:1).
+12. **Tamanhos fora da escala** (24, 28, 32px) e fontes de 10–11px: levados
+    para a escala 1,25; mínimo 12px (celular denso).
+13. **Alvo de toque de 40px** no menu do celular: agora 44px. "Como funciona"
+    vira "Etapas" só no menu do celular, para caber os quatro links a 360px.
+14. **Tracking:** títulos e nome com −0,02em.
+15. **Sem foco visível:** anel de foco de 2px.
+16. **Promessa e número inventado:** "aumentam as chances", "passam
+    credibilidade", "a maioria das buscas acontece pelo celular", "ser mais
+    vista nas buscas" no `meta description` (agora é a bio exata) e as 5
+    estrelas do mapa foram reescritos ou removidos.
+17. **Layout do celular empilhava** a demonstração em ≤400px; agora fica em
+    duas colunas como no desktop.
+18. **Hero sem ação na primeira dobra:** botão "Chamar no WhatsApp" adicionado
+    ao hero (continua só visual).
+19. **Peso:** a mesma foto estava embutida duas vezes em 828×800 (cerca de
+    164 KB cada, em base64). Agora duas versões menores da mesma foto
+    (288px e 640px). `index.html` caiu de ~365 KB para ~105 KB.
+20. **Rede de segurança da animação:** o script antigo mostrava tudo após 1s,
+    o que desfazia a animação; trocado pela regra de 6.9.
+
+## 8. Rotina de verificação visual
+
+Obrigatória em toda mudança de tela. Só commitar depois de passar.
+
+1. `node <pasta-da-skill-cara-propria>/scripts/varredura.mjs .` sem ERRO.
+2. Abrir `index.html` num navegador real (Playwright/Chromium serve) em 360,
+   390 e 1440px, com `prefers-color-scheme` claro e escuro (o resultado tem de
+   ser idêntico).
+3. Rodar `scripts/medir-no-navegador.js`: sem rolagem horizontal, sem
+   contraste ruim, sem alvo de toque pequeno, sem imagem sem dimensão, uma
+   família de fonte, zero animação infinita.
+4. Testar a animação: com movimento normal (itens abaixo da dobra começam
+   ocultos, aparecem ao rolar, em sequência, e todos terminam visíveis);
+   com `reduce`; sem JavaScript; sem `IntersectionObserver`; com observador
+   que nunca dispara.
+5. Passar `referencias/10-anti-ia.md` item por item no print.
+6. Conferir as regras fixas de 6.7 (bio, serviços, sem a sigla em inglês,
+   botão sem número, `_headers` intacto) com `git diff`.
