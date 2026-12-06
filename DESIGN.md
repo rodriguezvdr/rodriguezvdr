@@ -283,3 +283,7 @@ Espaço vazio grande entre o botão do WhatsApp do hero e a seção Serviços: e
 ## Atualização 06/12/2026 (noite, Como funciona)
 
 Escada removida: as 3 etapas estavam desalinhadas (cada uma mais baixa que a anterior) e difíceis de ler. Agora ficam alinhadas na mesma altura, com uma linha do tempo: quando a seção entra na tela, a linha azul se preenche da esquerda para a direita e os números 1, 2 e 3 acendem em azul, um depois do outro. No celular a linha acompanha os números menores. Sem JavaScript ou com movimento reduzido, a linha e os números aparecem no estado final.
+
+## Atualização 06/12/2026 (noite, bio do hero)
+
+Bio do hero encurtada para a frase escolhida pelo Matheus: "Seu negócio fácil de encontrar no Google." Para o hero não ficar vazio antes do botão do WhatsApp, 3 selos curtos abaixo da frase: Site profissional, Perfil no Google, Aparecer no mapa. A versão completa da bio continua na seção Sobre.
