@@ -271,3 +271,7 @@ Remover os números quebrou a grade de Benefícios (4 colunas para 3 filhos: íc
 ## Atualização 06/12/2026 (noite, limpeza 2)
 
 Card do mapa do hero removido (muito chamativo). Caixas brancas dos ícones dos dois serviços removidas — os ícones ficaram soltos, em branco (cor --tinta), seguindo a identidade dos demais ícones do site.
+
+## Atualização 06/12/2026 (noite, limpeza 3)
+
+Caixa "Nos dois serviços, o objetivo é o mesmo..." removida. Paleta clareada mantendo o azul escuro: fundo #071120 → #0E2237, superfícies e linhas um a dois tons acima, textos secundários mais claros (#A9BCD4 → #C3D4E8) para melhorar a leitura sem virar tema claro.
