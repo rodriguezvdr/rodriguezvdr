@@ -303,3 +303,11 @@ Textos das 3 etapas enxugados para uma frase cada, e o passo 2 corrigido: "Eu cr
 ## Atualização 06/12/2026 (noite, selos do hero)
 
 Selos do hero reduzidos de 3 para 2, a pedido do Matheus e com aprovação dele: "Site profissional" e "Google Meu Negócio". Saiu "Aparecer no mapa" (e "Perfil no Google" virou "Google Meu Negócio").
+
+## Atualização 06/12/2026 (noite, Sobre)
+
+Sobre reduzido para um parágrafo só, com aprovação do Matheus: saiu o primeiro parágrafo (repetia o hero). O segundo foi ajustado com a palavra dele: "site ou cadastro no Google Meu Negócio" em vez de "site ou perfil no Google". Texto final: "Meu trabalho é direto: site ou cadastro no Google Meu Negócio bem feitos, com as informações da sua empresa corretas em todos os lugares, para o cliente encontrar você com facilidade."
+
+## Atualização 06/12/2026 (noite, Sobre, final)
+
+Sobre reduzido para um parágrafo só, com o texto aprovado pelo Matheus (segunda sugestão, com "site novo" trocado por "construção do seu site", palavra dele): "O que você precisar — construção do seu site ou cadastro no Google Meu Negócio — eu entrego com qualidade, para sua empresa ser encontrada com facilidade e passar confiança para quem busca pelo seu serviço." O primeiro parágrafo foi removido (repetia o hero).
