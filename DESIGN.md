@@ -287,3 +287,7 @@ Escada removida: as 3 etapas estavam desalinhadas (cada uma mais baixa que a ant
 ## Atualização 06/12/2026 (noite, bio do hero)
 
 Bio do hero encurtada para a frase escolhida pelo Matheus: "Seu negócio fácil de encontrar no Google." Para o hero não ficar vazio antes do botão do WhatsApp, 3 selos curtos abaixo da frase: Site profissional, Perfil no Google, Aparecer no mapa. A versão completa da bio continua na seção Sobre.
+
+## Atualização 06/12/2026 (noite, Serviços)
+
+Matheus achou a seção Serviços com texto demais, mas os textos são necessários — cortar deixaria vago. Solução sem cortar nada: hierarquia visual. Títulos continuam fortes, descrições ficaram menores (14px) e mais suaves (cor --tinta-3), itens com mais respiro (18px) e sem a linha divisória entre eles, para o olho ler os títulos primeiro e a descrição só quando quiser o detalhe.
