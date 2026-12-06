@@ -291,3 +291,7 @@ Bio do hero encurtada para a frase escolhida pelo Matheus: "Seu negócio fácil 
 ## Atualização 06/12/2026 (noite, Serviços)
 
 Matheus achou a seção Serviços com texto demais, mas os textos são necessários — cortar deixaria vago. Solução sem cortar nada: hierarquia visual. Títulos continuam fortes, descrições ficaram menores (14px) e mais suaves (cor --tinta-3), itens com mais respiro (18px) e sem a linha divisória entre eles, para o olho ler os títulos primeiro e a descrição só quando quiser o detalhe.
+
+## Atualização 06/12/2026 (noite, título de Benefícios)
+
+Título da seção trocado a pedido do Matheus (escolha dele entre 3 opções): "Benefícios para a sua empresa." → "O que você ganha." Subtítulo e textos dos 4 itens mantidos — o enxugamento dos textos ainda está pendente de aprovação dele.
