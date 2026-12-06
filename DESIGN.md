@@ -63,8 +63,8 @@ branco do ícone de site.
 | `--acao-texto` | `#8AB4FF` | texto e ícone na cor de ação sobre escuro |
 | `--acao-no-papel` | `#2F7CF6` | ícone azul dentro das caixas brancas dos serviços |
 | `--papel` | `#FFFFFF` | caixas brancas de 56px dos serviços, furo do pin |
-| `--ok` | `#34D399` | só estado: "Disponível para projetos", parque do mapa |
-| `--pin` | `#EA4335` | só o pin do mapa e o selo "Aparecer no mapa" |
+| `--ok` | `#34D399` | só o parque do mapa |
+| `--pin` | `#EA4335` | só o pin do mapa |
 | `--whats` / `-hover` | `#15803D` / `#166534` | só o botão "Chamar no WhatsApp" (branco sobre ele passa de 4,5:1) |
 
 ## 3. Tipografia
@@ -146,10 +146,10 @@ mais vista quando alguém buscar pelo seu serviço."
 | Seção | Estrutura dominante | Por quê |
 |---|---|---|
 | Hero | Prontuário: nome gigante, linha com foto + título + status, bio, botão, e a demonstração site + mapa com pin | em 5 segundos a pessoa vê quem é, o que faz e como fica na prática; o único peso 1 da página |
-| 01 Serviços | Especificação em duas colunas (tabela de ficha técnica) | são exatamente dois serviços com a mesma anatomia; a tabela deixa comparar sem virar três cards iguais |
-| 02 Benefícios | Extrato numerado em linhas (número, ícone, título, texto) | benefício é lista de itens que se leem em sequência; lista é lista, não grade de cards |
-| 03 Como funciona | Escada: nós numerados ligados por linha que desce a cada etapa | o processo tem ordem e avança; a escada mostra progresso e rima com as ruas do mapa |
-| 04 Sobre | Retrato + ficha | pessoa real com foto real; é o capítulo de confiança |
+| Serviços | Especificação em duas colunas (tabela de ficha técnica) | são exatamente dois serviços com a mesma anatomia; a tabela deixa comparar sem virar três cards iguais |
+| Benefícios | Extrato em linhas (ícone, título, texto) | benefício é lista de itens que se leem em sequência; lista é lista, não grade de cards |
+| Como funciona | Escada: nós numerados ligados por linha que desce a cada etapa | o processo tem ordem e avança; a escada mostra progresso e rima com as ruas do mapa |
+| Sobre | Retrato + ficha | pessoa real com foto real; é o capítulo de confiança |
 | Final | Chamada única centrada | fecha a página com uma frase, uma linha e um botão; é o único bloco centrado |
 
 Costura: o chip numerado senta sobre a linha de cada seção (marcador de mapa).
@@ -259,3 +259,7 @@ Obrigatória em toda mudança de tela. Só commitar depois de passar.
 5. Passar `referencias/10-anti-ia.md` item por item no print.
 6. Conferir as regras fixas de 6.7 (bio, serviços, sem a sigla em inglês,
    botão sem número, `_headers` intacto) com `git diff`.
+
+## Atualização 06/12/2026 (noite)
+
+Removidos a pedido do Matheus para limpar o visual: números das seções e dos itens de Benefícios, selo "Disponível para projetos", card de demonstração do site (ficou só o card do mapa no hero) e selo "Aparecer no mapa".
