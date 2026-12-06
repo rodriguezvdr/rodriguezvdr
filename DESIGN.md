@@ -311,3 +311,7 @@ Sobre reduzido para um parágrafo só, com aprovação do Matheus: saiu o primei
 ## Atualização 06/12/2026 (noite, Sobre, final)
 
 Sobre reduzido para um parágrafo só, com o texto aprovado pelo Matheus (segunda sugestão, com "site novo" trocado por "construção do seu site", palavra dele): "O que você precisar — construção do seu site ou cadastro no Google Meu Negócio — eu entrego com qualidade, para sua empresa ser encontrada com facilidade e passar confiança para quem busca pelo seu serviço." O primeiro parágrafo foi removido (repetia o hero).
+
+## Atualização 06/12/2026 (noite, selos do Sobre)
+
+Os selos "Sites" e "Google Meu Negócio" do Sobre viraram links: tocam e rolam até a coluna do serviço correspondente em Serviços (âncoras #servico-sites e #servico-google). Sem botão novo e sem repetir o WhatsApp. Ao passar o mouse, a borda do selo fica azul.

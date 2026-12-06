@@ -180,6 +180,8 @@
       .doc-texto p strong{color:var(--tinta)}
       .doc-selos{display:flex;flex-wrap:wrap;gap:var(--e1);margin-top:20px}
       .selo{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--linha-forte);background:var(--superficie-2);border-radius:var(--r-pilula);padding:7px 12px;font-size:var(--t-rotulo);font-weight:700;color:var(--tinta)}
+      a.selo{text-decoration:none}
+      a.selo:hover{border-color:var(--acao-texto)}
       .selo svg{width:16px;height:16px;flex:none}
       .selo .c-acao{color:var(--acao-texto)}.selo .c-pin{color:var(--pin)}
 
@@ -307,7 +309,7 @@
         <div class="wrap">
           <div class="painel-barra"><h2>Serviços<span class="pt">.</span></h2><p>Dois serviços, um objetivo: sua empresa fácil de encontrar no Google.</p></div>
           <div class="spec">
-            <article class="spec-col">
+            <article class="spec-col" id="servico-sites">
               <div class="spec-cab">
                 <div class="serv-icone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="15" height="11" rx="1.5"/><path d="M5.5 19h7M9.5 15v4"/><rect x="15.5" y="9.5" width="6" height="10.5" rx="1.6" fill="#fff"/><path d="M18.5 17.4h.01" stroke-width="2.4"/></svg></div>
                 <div class="rotulo">SERVIÇO 1</div><h3>Criação de sites</h3>
@@ -320,7 +322,7 @@
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg><div><b>Rápido e leve</b><span>Carregamento ágil para o visitante não desistir no caminho.</span></div></li>
               </ul>
             </article>
-            <article class="spec-col">
+            <article class="spec-col" id="servico-google">
               <div class="spec-cab">
                 <div class="serv-icone">
                   <!-- Ícone Google Meu Negócio: a loja do Perfil da Empresa -->
@@ -372,8 +374,8 @@
               <p class="nome">Matheus Rodrigues, 29 anos</p>
               <p>O que você precisar — construção do seu site ou cadastro no Google Meu Negócio — eu entrego com qualidade, para sua empresa ser encontrada com facilidade e passar confiança para quem busca pelo seu serviço.</p>
               <div class="doc-selos">
-                <span class="selo"><svg class="c-acao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="15" height="11" rx="1.5"/><path d="M5.5 19h7M9.5 15v4"/><rect x="15.5" y="9.5" width="6" height="10.5" rx="1.6"/></svg> Sites</span>
-                <span class="selo"><svg class="c-acao" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4v2h16V4zm1 10v-2l-1-5H4l-1 5v2h1v6h10v-6h4v6h2v-6h1zm-9 4H6v-4h6v4z"/></svg> Google Meu Negócio</span>
+                <a class="selo" href="#servico-sites"><svg class="c-acao" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="15" height="11" rx="1.5"/><path d="M5.5 19h7M9.5 15v4"/><rect x="15.5" y="9.5" width="6" height="10.5" rx="1.6"/></svg> Sites</a>
+                <a class="selo" href="#servico-google"><svg class="c-acao" viewBox="0 0 24 24"><path fill="currentColor" d="M20 4H4v2h16V4zm1 10v-2l-1-5H4l-1 5v2h1v6h10v-6h4v6h2v-6h1zm-9 4H6v-4h6v4z"/></svg> Google Meu Negócio</a>
               </div>
             </div>
           </div>
