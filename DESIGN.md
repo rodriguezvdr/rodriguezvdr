@@ -279,3 +279,7 @@ Caixa "Nos dois serviços, o objetivo é o mesmo..." removida. Paleta clareada m
 ## Atualização 06/12/2026 (noite, limpeza 4)
 
 Espaço vazio grande entre o botão do WhatsApp do hero e a seção Serviços: era o padding somado (hero 64px embaixo + Serviços 80px em cima = 144px). Apertado para 40px + 56px. Seção final também apertada de 96px para 64px (48px no celular).
+
+## Atualização 06/12/2026 (noite, Como funciona)
+
+Escada removida: as 3 etapas estavam desalinhadas (cada uma mais baixa que a anterior) e difíceis de ler. Agora ficam alinhadas na mesma altura, com uma linha do tempo: quando a seção entra na tela, a linha azul se preenche da esquerda para a direita e os números 1, 2 e 3 acendem em azul, um depois do outro. No celular a linha acompanha os números menores. Sem JavaScript ou com movimento reduzido, a linha e os números aparecem no estado final.

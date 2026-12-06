@@ -154,14 +154,17 @@
       .razao h3{font-size:var(--t-h3);font-weight:700;line-height:1.35;letter-spacing:-.02em}
       .razao p{color:var(--tinta-2);font-size:var(--t-corpo)}
 
-      /* COMO FUNCIONA: estrutura dominante = escada (linha do tempo que desce) */
-      .trilho{--gap:var(--e3);display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);align-items:start}
+      /* COMO FUNCIONA: linha do tempo alinhada; a linha se preenche e os números acendem quando a seção entra na tela */
+      .trilho{--gap:var(--e3);display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);align-items:start;position:relative}
+      .trilho::before{content:"";position:absolute;top:20px;left:20px;right:20px;height:2px;background:var(--linha-forte);border-radius:2px}
+      .trilho::after{content:"";position:absolute;top:20px;left:20px;height:2px;width:0;background:var(--acao);border-radius:2px;transition:width .9s var(--curva)}
+      .trilho.ativo::after{width:calc(100% - 40px)}
       .etapa{position:relative;padding-top:56px}
-      .etapa:nth-child(2){margin-top:var(--e3)}
-      .etapa:nth-child(3){margin-top:var(--e6)}
-      .etapa::before{content:"";position:absolute;top:20px;left:20px;width:calc(100% + var(--gap));height:var(--e3);border-top:1px solid var(--linha-forte);border-right:1px solid var(--linha-forte)}
-      .etapa:last-child::before{display:none}
-      .etapa .no{position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;border:1px solid var(--linha-forte);background:var(--fundo);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:var(--t-corpo);color:var(--acao-texto);z-index:1}
+      .etapa .no{position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;border:1px solid var(--linha-forte);background:var(--fundo);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:var(--t-corpo);color:var(--acao-texto);z-index:1;transition:background .35s var(--curva),color .35s var(--curva),border-color .35s var(--curva)}
+      .trilho.ativo .etapa .no{background:var(--acao);border-color:var(--acao);color:#fff}
+      .trilho.ativo .etapa:nth-child(2) .no{transition-delay:.3s}
+      .trilho.ativo .etapa:nth-child(3) .no{transition-delay:.6s}
+      @media (prefers-reduced-motion: reduce){.trilho::after,.trilho .no{transition:none}}
       .etapa h3{font-size:var(--t-h3);font-weight:700;letter-spacing:-.02em}
       .etapa p{margin-top:var(--e1);color:var(--tinta-2);font-size:var(--t-corpo)}
 
@@ -245,11 +248,11 @@
         .razao p{grid-column:2}
         .trilho{--gap:var(--e2)}
         .etapa{padding-top:48px}
-        .etapa:nth-child(2){margin-top:var(--e2)}
-        .etapa:nth-child(3){margin-top:var(--e4)}
-        .etapa::before{height:var(--e2)}
         .etapa .no{width:32px;height:32px;font-size:var(--t-rotulo)}
-        .etapa::before{top:16px;left:16px}
+        .trilho::before,.trilho::after{top:16px}
+        .trilho::before{left:16px;right:16px}
+        .trilho::after{left:16px}
+        .trilho.ativo::after{width:calc(100% - 32px)}
         .doc{grid-template-columns:1fr 2fr;gap:var(--e2)}
         .doc-texto p{margin-top:var(--e1)}
         .selo{padding:5px 9px}
@@ -440,6 +443,17 @@
           raiz.classList.remove("anim");
           alvos.forEach(function (el) { el.classList.remove("rv", "on"); el.style.transitionDelay = ""; });
         }
+      })();
+      /* Linha do tempo de "Como funciona": preenche e acende os números quando a seção entra na tela. */
+      (function () {
+        var trilho = document.querySelector('.trilho');
+        if (!trilho) return;
+        function ativar() { trilho.classList.add('ativo'); }
+        if (!('IntersectionObserver' in window)) { ativar(); return; }
+        var io2 = new IntersectionObserver(function (entradas) {
+          entradas.forEach(function (e) { if (e.isIntersecting) { ativar(); io2.disconnect(); } });
+        }, { threshold: 0.3 });
+        io2.observe(trilho);
       })();
     </script>
   </body>
