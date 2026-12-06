@@ -263,3 +263,7 @@ Obrigatória em toda mudança de tela. Só commitar depois de passar.
 ## Atualização 06/12/2026 (noite)
 
 Removidos a pedido do Matheus para limpar o visual: números das seções e dos itens de Benefícios, selo "Disponível para projetos", card de demonstração do site (ficou só o card do mapa no hero) e selo "Aparecer no mapa".
+
+## Atualização 06/12/2026 (noite, correção)
+
+Remover os números quebrou a grade de Benefícios (4 colunas para 3 filhos: ícone, título e texto caíram nas colunas erradas e o título ficou espremido). Grade corrigida para 3 colunas (ícone 24px, título 240px, texto) no desktop e 2 colunas no celular. Foto do hero removida a pedido do Matheus — a foto continua na seção Sobre.
