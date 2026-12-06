@@ -299,3 +299,7 @@ Título da seção trocado a pedido do Matheus (escolha dele entre 3 opções): 
 ## Atualização 06/12/2026 (noite, Como funciona)
 
 Textos das 3 etapas enxugados para uma frase cada, e o passo 2 corrigido: "Eu crio o site e cadastro sua empresa..." assumia que o cliente quer os dois serviços. Novo passo 2: "Eu crio o que você pediu: o site, o perfil no Google, ou os dois." A bio do Sobre tem o mesmo problema e será ajustada em seguida.
+
+## Atualização 06/12/2026 (noite, selos do hero)
+
+Selos do hero reduzidos de 3 para 2, a pedido do Matheus e com aprovação dele: "Site profissional" e "Google Meu Negócio". Saiu "Aparecer no mapa" (e "Perfil no Google" virou "Google Meu Negócio").
