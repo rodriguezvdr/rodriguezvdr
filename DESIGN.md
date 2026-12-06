@@ -295,3 +295,7 @@ Matheus achou a seção Serviços com texto demais, mas os textos são necessár
 ## Atualização 06/12/2026 (noite, título de Benefícios)
 
 Título da seção trocado a pedido do Matheus (escolha dele entre 3 opções): "Benefícios para a sua empresa." → "O que você ganha." Subtítulo e textos dos 4 itens mantidos — o enxugamento dos textos ainda está pendente de aprovação dele.
+
+## Atualização 06/12/2026 (noite, Como funciona)
+
+Textos das 3 etapas enxugados para uma frase cada, e o passo 2 corrigido: "Eu crio o site e cadastro sua empresa..." assumia que o cliente quer os dois serviços. Novo passo 2: "Eu crio o que você pediu: o site, o perfil no Google, ou os dois." A bio do Sobre tem o mesmo problema e será ajustada em seguida.
