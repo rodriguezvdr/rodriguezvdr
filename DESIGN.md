@@ -275,3 +275,7 @@ Card do mapa do hero removido (muito chamativo). Caixas brancas dos ícones dos 
 ## Atualização 06/12/2026 (noite, limpeza 3)
 
 Caixa "Nos dois serviços, o objetivo é o mesmo..." removida. Paleta clareada mantendo o azul escuro: fundo #071120 → #0E2237, superfícies e linhas um a dois tons acima, textos secundários mais claros (#A9BCD4 → #C3D4E8) para melhorar a leitura sem virar tema claro.
+
+## Atualização 06/12/2026 (noite, limpeza 4)
+
+Espaço vazio grande entre o botão do WhatsApp do hero e a seção Serviços: era o padding somado (hero 64px embaixo + Serviços 80px em cima = 144px). Apertado para 40px + 56px. Seção final também apertada de 96px para 64px (48px no celular).
