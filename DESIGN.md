@@ -267,3 +267,7 @@ Removidos a pedido do Matheus para limpar o visual: números das seções e dos 
 ## Atualização 06/12/2026 (noite, correção)
 
 Remover os números quebrou a grade de Benefícios (4 colunas para 3 filhos: ícone, título e texto caíram nas colunas erradas e o título ficou espremido). Grade corrigida para 3 colunas (ícone 24px, título 240px, texto) no desktop e 2 colunas no celular. Foto do hero removida a pedido do Matheus — a foto continua na seção Sobre.
+
+## Atualização 06/12/2026 (noite, limpeza 2)
+
+Card do mapa do hero removido (muito chamativo). Caixas brancas dos ícones dos dois serviços removidas — os ícones ficaram soltos, em branco (cor --tinta), seguindo a identidade dos demais ícones do site.
