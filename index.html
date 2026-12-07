@@ -254,7 +254,7 @@
         .painel-barra{gap:var(--e1);padding-bottom:var(--e1);margin-bottom:var(--e3)}
         .painel-barra p{display:none}
         .spec{grid-template-columns:1fr}
-        .spec-col{padding:14px}
+        .spec-col{padding:14px;cursor:pointer}
         .spec-col + .spec-col{border-left:none;border-top:1px solid var(--linha)}
         .spec-mais{display:flex;justify-content:space-between;align-items:center;width:100%;background:none;border:none;color:var(--acao-texto);font:inherit;font-weight:700;font-size:var(--t-corpo);text-align:left;padding:14px 0 0;cursor:pointer}
         .spec-mais::after{content:"\25BE";transition:transform .4s var(--abre)}
@@ -486,12 +486,21 @@
       })();
       /* Serviços no celular: "Ver o que está incluído" abre/fecha os itens. */
       (function () {
+        function alternar(coluna) {
+          var botao = coluna.querySelector('.spec-mais');
+          var aberto = coluna.classList.toggle('aberto');
+          botao.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+          botao.textContent = aberto ? 'Fechar' : 'Ver o que está incluído';
+        }
+        document.querySelectorAll('.spec-col').forEach(function (coluna) {
+          coluna.addEventListener('click', function (evento) {
+            if (evento.target.closest('.spec-mais')) return;
+            alternar(coluna);
+          });
+        });
         document.querySelectorAll('.spec-mais').forEach(function (botao) {
           botao.addEventListener('click', function () {
-            var coluna = botao.closest('.spec-col');
-            var aberto = coluna.classList.toggle('aberto');
-            botao.setAttribute('aria-expanded', aberto ? 'true' : 'false');
-            botao.textContent = aberto ? 'Fechar' : 'Ver o que está incluído';
+            alternar(botao.closest('.spec-col'));
           });
         });
       })();

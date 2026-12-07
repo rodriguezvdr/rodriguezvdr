@@ -391,3 +391,7 @@ A abertura estava brusca (0,35s com curva que arranca forte). Agora desliza em 0
 ## Atualização 07/12/2026 (madrugada, Claude refaz a abertura dos Serviços)
 
 O Claude refez a animação de abrir/fechar dos Serviços no celular: trocou o max-height fixo por grid-template-rows de 0fr para 1fr (altura real do conteúdo), com 0,4s e a mesma curva nos dois sentidos, e tirou o fade escalonado dos itens. Cada lista ganhou um <div class="spec-recolhe"> em volta, a animação de rolagem não briga mais com a do botão no celular, a lista fechada fica invisível para teclado e leitor de tela, e com movimento reduzido abre e fecha na hora. Textos, cores e layout iguais; no computador o div novo é display:contents.
+
+## Atualização 07/12/2026 (madrugada, cartão inteiro abre os itens)
+
+No celular, tocar em qualquer lugar do cartão do serviço abre e fecha os itens, igual ao botão "Ver o que está incluído" (o clique no botão continua valendo uma vez só). No computador não muda nada.
