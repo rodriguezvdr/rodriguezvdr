@@ -347,3 +347,7 @@ O título do hero ("Criação de sites e Google Meu Negócio") e os títulos dos
 ## Atualização 06/12/2026 (noite, selos do hero)
 
 Os selos "Site profissional" e "Google Meu Negócio" do hero pareciam botões por causa da borda em formato de pílula. Perderam borda e fundo e ficaram só como texto, separados por um ponto azul. Os selos do Sobre continuam com a pílula, porque são links de verdade.
+
+## Atualização 06/12/2026 (noite, menu removido)
+
+O menu do topo (Serviços, Benefícios, Como funciona, Sobre) foi removido: o site é uma página só e curta, o menu só repetia o que a rolagem mostra e pesava no minimalismo. No topo ficou só o nome RODRIGUEZVDR.
