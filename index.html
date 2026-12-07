@@ -47,6 +47,7 @@
         --r-controle:8px;--r-card:12px;--r-pilula:999px;
         --curva:cubic-bezier(.2,.8,.2,1);
         --curva-suave:cubic-bezier(.22,1,.36,1);
+        --abre:cubic-bezier(.4,0,.2,1);
       }
       *{box-sizing:border-box}
       html{scroll-behavior:smooth;overflow-x:clip}
@@ -145,6 +146,7 @@
       .spec-cab h3{font-size:var(--t-h3);margin-top:6px;letter-spacing:-.02em}
       .spec-cab p{margin-top:var(--e1);color:var(--tinta-2);font-size:var(--t-corpo);line-height:1.55}
       .spec-mais{display:none}
+      .spec-recolhe{display:contents}
       .spec-lista{list-style:none;margin:0;padding:0}
       .spec-lista li{display:flex;gap:12px;padding:18px 0;align-items:flex-start}
       .spec-lista li:last-child{border-bottom:none;padding-bottom:0}
@@ -255,17 +257,15 @@
         .spec-col{padding:14px}
         .spec-col + .spec-col{border-left:none;border-top:1px solid var(--linha)}
         .spec-mais{display:flex;justify-content:space-between;align-items:center;width:100%;background:none;border:none;color:var(--acao-texto);font:inherit;font-weight:700;font-size:var(--t-corpo);text-align:left;padding:14px 0 0;cursor:pointer}
-        .spec-mais::after{content:"\25BE";transition:transform .25s var(--curva)}
+        .spec-mais::after{content:"\25BE";transition:transform .4s var(--abre)}
         .spec-col.aberto .spec-mais::after{transform:rotate(180deg)}
-        .spec-lista{max-height:0;overflow:hidden;opacity:0;transition:max-height .6s var(--curva-suave),opacity .5s var(--curva-suave)}
-        .spec-col.aberto .spec-lista{max-height:480px;opacity:1}
-        .spec-lista li{transition:opacity .45s var(--curva-suave),transform .45s var(--curva-suave)}
-        .spec-col:not(.aberto) .spec-lista li{opacity:0;transform:translateY(6px)}
-        .spec-col.aberto .spec-lista li{opacity:1;transform:none}
-        .spec-col.aberto .spec-lista li:nth-child(1){transition-delay:.05s}
-        .spec-col.aberto .spec-lista li:nth-child(2){transition-delay:.12s}
-        .spec-col.aberto .spec-lista li:nth-child(3){transition-delay:.19s}
-        .spec-col.aberto .spec-lista li:nth-child(4){transition-delay:.26s}
+        /* Abrir/fechar: altura real do conteúdo (grid 0fr -> 1fr), mesma curva e tempo nos dois sentidos */
+        .spec-recolhe{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .4s var(--abre),visibility 0s linear .4s}
+        .spec-col.aberto .spec-recolhe{grid-template-rows:1fr;visibility:visible;transition:grid-template-rows .4s var(--abre),visibility 0s}
+        .spec-recolhe .spec-lista{min-height:0;overflow:hidden;opacity:0;transition:opacity .3s var(--abre)}
+        .spec-col.aberto .spec-recolhe .spec-lista{opacity:1}
+        /* os itens não animam por conta própria: quem anima é o bloco inteiro */
+        html.anim .spec-lista li.rv{opacity:1;translate:none;transition:none}
         .serv-icone{margin-bottom:10px}
         .spec-cab p{line-height:1.5}
         .spec-lista li{gap:var(--e1);padding:14px 0}
@@ -292,6 +292,7 @@
         .btn-whatsapp{min-height:48px;padding:12px var(--e3)}
         .foot{flex-wrap:nowrap;gap:var(--e2)}.foot .brand{font-size:var(--t-rotulo)}.foot p{text-align:right}
       }
+      @media (prefers-reduced-motion:reduce){.spec-recolhe,.spec-col.aberto .spec-recolhe,.spec-recolhe .spec-lista,.spec-mais::after{transition:none}}
     </style>
   </head>
   <body>
@@ -337,13 +338,13 @@
                 <div class="rotulo">SERVIÇO 1</div><h3>Criação de sites</h3>
                 <p>Um site profissional para apresentar sua empresa, seus serviços e facilitar o contato de quem já está procurando por você.</p>
               </div>
-              <button class="spec-mais" type="button" aria-expanded="false">Ver o que está incluído</button>
-              <ul class="spec-lista">
+              <button class="spec-mais" type="button" aria-expanded="false" aria-controls="lista-sites">Ver o que está incluído</button>
+              <div class="spec-recolhe" id="lista-sites"><ul class="spec-lista">
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M2 7h5M17 7h5M2 17h5M17 17h5"/></svg><div><b>Responsivo</b><span>Funciona bem no celular e no computador.</span></div></li>
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><div><b>Feito para ser encontrado</b><span>Páginas organizadas, com as informações certas, para o Google entender o que sua empresa faz.</span></div></li>
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h13"/></svg><div><b>Apresentação clara</b><span>Serviços, diferenciais e formas de contato sem enrolação.</span></div></li>
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg><div><b>Rápido e leve</b><span>Carregamento ágil para o visitante não desistir no caminho.</span></div></li>
-              </ul>
+              </ul></div>
             </article>
             <article class="spec-col" id="servico-google">
               <div class="spec-cab">
@@ -354,13 +355,13 @@
                 <div class="rotulo">SERVIÇO 2</div><h3>Google Meu Negócio</h3>
                 <p>O perfil da sua empresa no Google e no Maps, criado e ajustado para quem busca pelo seu serviço na sua região encontrar você.</p>
               </div>
-              <button class="spec-mais" type="button" aria-expanded="false">Ver o que está incluído</button>
-              <ul class="spec-lista">
+              <button class="spec-mais" type="button" aria-expanded="false" aria-controls="lista-google">Ver o que está incluído</button>
+              <div class="spec-recolhe" id="lista-google"><ul class="spec-lista">
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Cadastramento da empresa</b><span>Criação do perfil do zero, com os dados certos.</span></div></li>
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg><div><b>Otimização do perfil</b><span>Categorias, serviços, descrição, fotos e informações completas.</span></div></li>
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Ajustes no perfil</b><span>Horário, endereço, telefone e área de atendimento atualizados.</span></div></li>
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8-7 10-3.5-2-7-5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg><div><b>Correção de problemas</b><span>Revisão de perfis com informações erradas, duplicados ou incompletos.</span></div></li>
-              </ul>
+              </ul></div>
             </article>
           </div>
         </div>

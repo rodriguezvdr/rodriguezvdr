@@ -387,3 +387,7 @@ No celular, a lista de itens do serviço agora desce deslizando em 0,35s ao toca
 ## Atualização 06/12/2026 (noite, abertura ainda mais suave)
 
 A abertura estava brusca (0,35s com curva que arranca forte). Agora desliza em 0,6s com curva suave que desacelera no final, altura ajustada ao tamanho real da lista e os itens aparecem um depois do outro com fade leve. Sem animação para quem prefere movimento reduzido.
+
+## Atualização 07/12/2026 (madrugada, Claude refaz a abertura dos Serviços)
+
+O Claude refez a animação de abrir/fechar dos Serviços no celular: trocou o max-height fixo por grid-template-rows de 0fr para 1fr (altura real do conteúdo), com 0,4s e a mesma curva nos dois sentidos, e tirou o fade escalonado dos itens. Cada lista ganhou um <div class="spec-recolhe"> em volta, a animação de rolagem não briga mais com a do botão no celular, a lista fechada fica invisível para teclado e leitor de tela, e com movimento reduzido abre e fecha na hora. Textos, cores e layout iguais; no computador o div novo é display:contents.
