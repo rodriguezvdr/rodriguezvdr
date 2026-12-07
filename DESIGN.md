@@ -355,3 +355,7 @@ O menu do topo (Serviços, Benefícios, Como funciona, Sobre) foi removido: o si
 ## Atualização 06/12/2026 (noite, respiro entre seções)
 
 Os espaços entre as seções estavam grandes demais, principalmente no celular (mais de 100px de vazio entre o fim de uma seção e o começo da outra), e as linhas divisórias flutuavam no meio do vazio. Respiro apertado para 40px no computador e 32px no celular, e as linhas entre as seções foram removidas — as seções já se diferenciam pela cor de fundo.
+
+## Atualização 06/12/2026 (noite, hero no celular)
+
+No celular o hero ocupava a tela inteira e os Serviços só apareciam depois de rolar. No celular os dois botões agora ficam lado a lado (o secundário mostra só "Como funciona" para caber), o nome RODRIGUEZVDR ficou menor e o espaço embaixo do hero foi apertado, para o título "Serviços." e o começo dos cartões já aparecerem na primeira tela. A animação não mudou.
