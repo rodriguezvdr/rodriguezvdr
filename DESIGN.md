@@ -351,3 +351,7 @@ Os selos "Site profissional" e "Google Meu Negócio" do hero pareciam botões po
 ## Atualização 06/12/2026 (noite, menu removido)
 
 O menu do topo (Serviços, Benefícios, Como funciona, Sobre) foi removido: o site é uma página só e curta, o menu só repetia o que a rolagem mostra e pesava no minimalismo. No topo ficou só o nome RODRIGUEZVDR.
+
+## Atualização 06/12/2026 (noite, respiro entre seções)
+
+Os espaços entre as seções estavam grandes demais, principalmente no celular (mais de 100px de vazio entre o fim de uma seção e o começo da outra), e as linhas divisórias flutuavam no meio do vazio. Respiro apertado para 40px no computador e 32px no celular, e as linhas entre as seções foram removidas — as seções já se diferenciam pela cor de fundo.
