@@ -395,3 +395,16 @@ O Claude refez a animação de abrir/fechar dos Serviços no celular: trocou o m
 ## Atualização 07/12/2026 (madrugada, cartão inteiro abre os itens)
 
 No celular, tocar em qualquer lugar do cartão do serviço abre e fecha os itens, igual ao botão "Ver o que está incluído" (o clique no botão continua valendo uma vez só). No computador não muda nada.
+
+## 07/12/2026 — Auditoria completa (Claude) + FAQ e preços
+Auditoria feita pelo Claude sobre a main (commit bb9fbed). Aplicado por Muse com aprovação do Matheus ("aplique tudo que o claude falou").
+- Título e descrição: agora dizem "em todo o Brasil" (atendimento é Brasil todo, não só Goiânia). Descrição curta, sem promessa de resultado.
+- Meta: canonical, og:type/url/title/description/locale e dados estruturados LocalBusiness (areaServed BR, ofertas com preços) dentro do index.html.
+- robots.txt e sitemap NÃO criados: o _headers do repo força Content-Type text/html para tudo, então esses arquivos seriam servidos com o tipo errado.
+- Nova seção "Perguntas frequentes" (details/summary, abre e fecha no toque) com 6 perguntas: preço (site R$ 997,47 e cadastro R$ 500,00, ambos 50% no início e 50% na entrega), contratar só um serviço, o que precisa para começar, ajustes depois de pronto, prazo de até 48 horas, e segurança (contrato de prestação de serviços + 50% só na entrega).
+- Celular: texto de leitura dos itens e do rodapé de 13px para 15px; "Como funciona" empilhado na vertical (linha do tempo vertical, círculo 32px, linha à esquerda); alvos de toque com mínimo de 44px (botão "Ver o que está incluído" e selos do Sobre).
+- Serviços: os itens só ficam escondidos quando o JS está ativo (classe `js` no <html>); sem JS, a lista aparece aberta. Toque no cartão inteiro só vale no celular e não fecha mais ao tocar no conteúdo aberto.
+- Limpeza: foto do Sobre de 640×618 para 320×309; removidos ~39 linhas de CSS morto (mapa, mock, avatar, status, spec-nota) e o peso 500 do Google Fonts. Arquivo de ~89 KB para ~56 KB.
+- Acessibilidade: header e footer com aria-label; VDR pequeno (rodapé e topo no celular) agora usa o azul claro --acao-texto (contraste 4,47:1 → acima de 4,5:1).
+- WhatsApp continua só visual (Matheus ainda não estruturou no celular) — botões não fazem nada por decisão dele.
+- NÃO aplicado (decisão do Matheus / texto já aprovado por ele): cortar a seção "O que você ganha", reescrever a bio do Sobre, tirar o segundo botão do hero, unificar o fundo das seções. O corte dos textos de "O que você ganha" segue pendente de aprovação desde 06/12.
