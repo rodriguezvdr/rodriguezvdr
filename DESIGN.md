@@ -331,3 +331,7 @@ O item "Feito para o celular" foi removido de "O que você ganha": era caracter�
 ## Atualização 06/12/2026 (noite, animação Como funciona)
 
 A animação da linha do tempo estava rápida demais (pouco mais de 1s no total). Deixada mais lenta: a linha azul enche em 2,4s e as bolinhas acendem com 0,8s de diferença entre elas, total de ~3s, para o cliente ver a animação acontecendo.
+
+## Atualização 06/12/2026 (noite, animação Como funciona 2)
+
+Ainda estava rápida para quem rola a página: a animação tocava uma vez só e podia passar despercebida. Ficou mais lenta ainda (linha em 4s, bolinhas com 1,3s de diferença, ~5s no total) e agora repete toda vez que a seção entra na tela.

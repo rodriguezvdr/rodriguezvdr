@@ -161,13 +161,13 @@
       /* COMO FUNCIONA: linha do tempo alinhada; a linha se preenche e os números acendem quando a seção entra na tela */
       .trilho{--gap:var(--e3);display:grid;grid-template-columns:repeat(3,1fr);gap:var(--gap);align-items:start;position:relative}
       .trilho::before{content:"";position:absolute;top:20px;left:20px;right:20px;height:2px;background:var(--linha-forte);border-radius:2px}
-      .trilho::after{content:"";position:absolute;top:20px;left:20px;height:2px;width:0;background:var(--acao);border-radius:2px;transition:width 2.4s var(--curva)}
+      .trilho::after{content:"";position:absolute;top:20px;left:20px;height:2px;width:0;background:var(--acao);border-radius:2px;transition:width 4s var(--curva)}
       .trilho.ativo::after{width:calc(100% - 40px)}
       .etapa{position:relative;padding-top:56px}
-      .etapa .no{position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;border:1px solid var(--linha-forte);background:var(--fundo);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:var(--t-corpo);color:var(--acao-texto);z-index:1;transition:background .5s var(--curva),color .5s var(--curva),border-color .5s var(--curva)}
+      .etapa .no{position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;border:1px solid var(--linha-forte);background:var(--fundo);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:var(--t-corpo);color:var(--acao-texto);z-index:1;transition:background .6s var(--curva),color .6s var(--curva),border-color .6s var(--curva)}
       .trilho.ativo .etapa .no{background:var(--acao);border-color:var(--acao);color:#fff}
-      .trilho.ativo .etapa:nth-child(2) .no{transition-delay:.8s}
-      .trilho.ativo .etapa:nth-child(3) .no{transition-delay:1.6s}
+      .trilho.ativo .etapa:nth-child(2) .no{transition-delay:1.3s}
+      .trilho.ativo .etapa:nth-child(3) .no{transition-delay:2.6s}
       @media (prefers-reduced-motion: reduce){.trilho::after,.trilho .no{transition:none}}
       .etapa h3{font-size:var(--t-h3);font-weight:700;letter-spacing:-.02em}
       .etapa p{margin-top:var(--e1);color:var(--tinta-2);font-size:var(--t-corpo)}
@@ -455,9 +455,10 @@
         var trilho = document.querySelector('.trilho');
         if (!trilho) return;
         function ativar() { trilho.classList.add('ativo'); }
+        function desativar() { trilho.classList.remove('ativo'); }
         if (!('IntersectionObserver' in window)) { ativar(); return; }
         var io2 = new IntersectionObserver(function (entradas) {
-          entradas.forEach(function (e) { if (e.isIntersecting) { ativar(); io2.disconnect(); } });
+          entradas.forEach(function (e) { if (e.isIntersecting) { ativar(); } else { desativar(); } });
         }, { threshold: 0.3 });
         io2.observe(trilho);
       })();
