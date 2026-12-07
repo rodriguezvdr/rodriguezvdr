@@ -319,3 +319,7 @@ Os selos "Sites" e "Google Meu Negócio" do Sobre viraram links: tocam e rolam a
 ## Atualização 06/12/2026 (noite, botão do hero)
 
 O botão "Chamar no WhatsApp" do hero estava sozinho e estranho. Ao lado dele entrou um link discreto "Ver como funciona" (rola até a seção das etapas), para quem não quer chamar no WhatsApp de cara. O botão da seção final continua sozinho.
+
+## Atualização 06/12/2026 (noite, botão Ver como funciona)
+
+O link "Ver como funciona" estava discreto demais e não parecia botão. Virou botão secundário: mesmo tamanho do botão do WhatsApp, fundo transparente, borda e texto azuis.
