@@ -339,3 +339,7 @@ Ainda estava rápida para quem rola a página: a animação tocava uma vez só e
 ## Atualização 06/12/2026 (noite, peso dos títulos)
 
 Os títulos das seções ("Como funciona.", "O que você ganha.", "Serviços.") estavam em Montserrat Black (900) e pareciam pesados demais. Baixados para Bold (700) e sem o aperto entre letras. O título do hero e o nome RODRIGUEZVDR continuam em 900.
+
+## Atualização 06/12/2026 (noite, peso dos títulos 2)
+
+O título do hero ("Criação de sites e Google Meu Negócio") e os títulos dos serviços ainda estavam em 900 e pareciam fortes. Baixados para 700 também. Agora só o nome RODRIGUEZVDR continua em 900.
