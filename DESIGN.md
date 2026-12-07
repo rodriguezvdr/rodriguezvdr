@@ -375,3 +375,7 @@ O espaço entre os botões do hero e o título "Serviços." ainda estava grande 
 ## Atualização 06/12/2026 (noite, micro-interações)
 
 Micro-interações para o site responder ao visitante, sem mudar texto ou layout: nos Serviços, a coluna clareia o fundo e o ícone fica azul; nas linhas de "O que você ganha", destaque suave no fundo. Como a maioria usa o celular e celular não tem hover, o toque (:active) dá o mesmo destaque ao tocar; o hover só vale onde existe mouse.
+
+## Atualização 06/12/2026 (noite, Serviços mais leves no celular)
+
+No celular os dois serviços ficavam lado a lado em colunas estreitas, com todo o texto à mostra. Agora, no celular, os serviços ficam um embaixo do outro e os itens de cada um ficam recolhidos atrás de um botão "Ver o que está incluído" (abre e fecha ao tocar). Nenhum texto foi cortado. No computador não mudou nada.

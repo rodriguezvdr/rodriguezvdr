@@ -143,6 +143,7 @@
       .spec-cab .rotulo{font-size:var(--t-rotulo);font-weight:700;color:var(--acao-texto);letter-spacing:.06em}
       .spec-cab h3{font-size:var(--t-h3);margin-top:6px;letter-spacing:-.02em}
       .spec-cab p{margin-top:var(--e1);color:var(--tinta-2);font-size:var(--t-corpo);line-height:1.55}
+      .spec-mais{display:none}
       .spec-lista{list-style:none;margin:0;padding:0}
       .spec-lista li{display:flex;gap:12px;padding:18px 0;align-items:flex-start}
       .spec-lista li:last-child{border-bottom:none;padding-bottom:0}
@@ -249,7 +250,14 @@
         .mapa-card svg{width:22px;height:22px}
         .painel-barra{gap:var(--e1);padding-bottom:var(--e1);margin-bottom:var(--e3)}
         .painel-barra p{display:none}
+        .spec{grid-template-columns:1fr}
         .spec-col{padding:14px}
+        .spec-col + .spec-col{border-left:none;border-top:1px solid var(--linha)}
+        .spec-mais{display:flex;justify-content:space-between;align-items:center;width:100%;background:none;border:none;color:var(--acao-texto);font:inherit;font-weight:700;font-size:var(--t-corpo);text-align:left;padding:14px 0 0;cursor:pointer}
+        .spec-mais::after{content:"\25BE";transition:transform .25s var(--curva)}
+        .spec-col.aberto .spec-mais::after{transform:rotate(180deg)}
+        .spec-lista{display:none}
+        .spec-col.aberto .spec-lista{display:block}
         .serv-icone{margin-bottom:10px}
         .spec-cab p{line-height:1.5}
         .spec-lista li{gap:var(--e1);padding:14px 0}
@@ -321,6 +329,7 @@
                 <div class="rotulo">SERVIÇO 1</div><h3>Criação de sites</h3>
                 <p>Um site profissional para apresentar sua empresa, seus serviços e facilitar o contato de quem já está procurando por você.</p>
               </div>
+              <button class="spec-mais" type="button" aria-expanded="false">Ver o que está incluído</button>
               <ul class="spec-lista">
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M2 7h5M17 7h5M2 17h5M17 17h5"/></svg><div><b>Responsivo</b><span>Funciona bem no celular e no computador.</span></div></li>
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg><div><b>Feito para ser encontrado</b><span>Páginas organizadas, com as informações certas, para o Google entender o que sua empresa faz.</span></div></li>
@@ -337,6 +346,7 @@
                 <div class="rotulo">SERVIÇO 2</div><h3>Google Meu Negócio</h3>
                 <p>O perfil da sua empresa no Google e no Maps, criado e ajustado para quem busca pelo seu serviço na sua região encontrar você.</p>
               </div>
+              <button class="spec-mais" type="button" aria-expanded="false">Ver o que está incluído</button>
               <ul class="spec-lista">
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 1114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Cadastramento da empresa</b><span>Criação do perfil do zero, com os dados certos.</span></div></li>
                 <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg><div><b>Otimização do perfil</b><span>Categorias, serviços, descrição, fotos e informações completas.</span></div></li>
@@ -464,6 +474,17 @@
           entradas.forEach(function (e) { if (e.isIntersecting) { ativar(); } else { desativar(); } });
         }, { threshold: 0.3 });
         io2.observe(trilho);
+      })();
+      /* Serviços no celular: "Ver o que está incluído" abre/fecha os itens. */
+      (function () {
+        document.querySelectorAll('.spec-mais').forEach(function (botao) {
+          botao.addEventListener('click', function () {
+            var coluna = botao.closest('.spec-col');
+            var aberto = coluna.classList.toggle('aberto');
+            botao.setAttribute('aria-expanded', aberto ? 'true' : 'false');
+            botao.textContent = aberto ? 'Fechar' : 'Ver o que está incluído';
+          });
+        });
       })();
     </script>
   </body>
