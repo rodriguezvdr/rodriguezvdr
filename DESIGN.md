@@ -327,3 +327,7 @@ O link "Ver como funciona" estava discreto demais e não parecia botão. Virou b
 ## Atualização 06/12/2026 (noite, O que você ganha)
 
 O item "Feito para o celular" foi removido de "O que você ganha": era característica técnica, não resultado, e repetia a ideia do "Fácil de encontrar". A seção ficou com 3 itens.
+
+## Atualização 06/12/2026 (noite, animação Como funciona)
+
+A animação da linha do tempo estava rápida demais (pouco mais de 1s no total). Deixada mais lenta: a linha azul enche em 2,4s e as bolinhas acendem com 0,8s de diferença entre elas, total de ~3s, para o cliente ver a animação acontecendo.
