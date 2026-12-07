@@ -315,3 +315,7 @@ Sobre reduzido para um parágrafo só, com o texto aprovado pelo Matheus (segund
 ## Atualização 06/12/2026 (noite, selos do Sobre)
 
 Os selos "Sites" e "Google Meu Negócio" do Sobre viraram links: tocam e rolam até a coluna do serviço correspondente em Serviços (âncoras #servico-sites e #servico-google). Sem botão novo e sem repetir o WhatsApp. Ao passar o mouse, a borda do selo fica azul.
+
+## Atualização 06/12/2026 (noite, botão do hero)
+
+O botão "Chamar no WhatsApp" do hero estava sozinho e estranho. Ao lado dele entrou um link discreto "Ver como funciona" (rola até a seção das etapas), para quem não quer chamar no WhatsApp de cara. O botão da seção final continua sozinho.
