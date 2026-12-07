@@ -367,3 +367,7 @@ O bloco de início foi centralizado (nome, título, bio, selos e botões no cent
 ## Atualização 06/12/2026 (noite, reverte hero centralizado)
 
 O hero centralizado ficou estranho e foi revertido: volta o alinhamento à esquerda e o espaço de 40px embaixo do hero.
+
+## Atualização 06/12/2026 (noite, espaço hero-Serviços)
+
+O espaço entre os botões do hero e o título "Serviços." ainda estava grande (40px + 40px = 80px). Apertado para 56px no total (24px embaixo do hero + 32px em cima do Serviços), sem ficar colado.
