@@ -335,3 +335,7 @@ A animação da linha do tempo estava rápida demais (pouco mais de 1s no total)
 ## Atualização 06/12/2026 (noite, animação Como funciona 2)
 
 Ainda estava rápida para quem rola a página: a animação tocava uma vez só e podia passar despercebida. Ficou mais lenta ainda (linha em 4s, bolinhas com 1,3s de diferença, ~5s no total) e agora repete toda vez que a seção entra na tela.
+
+## Atualização 06/12/2026 (noite, peso dos títulos)
+
+Os títulos das seções ("Como funciona.", "O que você ganha.", "Serviços.") estavam em Montserrat Black (900) e pareciam pesados demais. Baixados para Bold (700) e sem o aperto entre letras. O título do hero e o nome RODRIGUEZVDR continuam em 900.

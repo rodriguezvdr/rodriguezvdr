@@ -50,7 +50,8 @@
       *{box-sizing:border-box}
       html{scroll-behavior:smooth;overflow-x:clip}
       body{margin:0;overflow-x:clip;background:var(--fundo);color:var(--tinta);font-family:"Montserrat",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:var(--t-corpo);line-height:1.6;-webkit-font-smoothing:antialiased}
-      h1,h2,h3{font-family:"Montserrat",system-ui,sans-serif;font-weight:900;line-height:1.2;margin:0}
+      h1,h3{font-family:"Montserrat",system-ui,sans-serif;font-weight:900;line-height:1.2;margin:0}
+      h2{font-family:"Montserrat",system-ui,sans-serif;font-weight:700;line-height:1.2;margin:0}
       p{margin:0} a{color:inherit} img{display:block;max-width:100%}
       :focus-visible{outline:2px solid var(--acao-texto);outline-offset:2px}
       .wrap{max-width:var(--largura);margin:0 auto;padding:0 var(--gut)}
@@ -79,7 +80,7 @@
       #sobre{padding:var(--e8) 0;--bg-secao:var(--superficie)}
       .painel-barra{display:flex;align-items:baseline;gap:var(--e2);border-bottom:1px solid var(--linha);padding-bottom:var(--e2);margin-bottom:var(--e4)}
       .painel-barra .n{position:absolute;top:0;left:max(var(--gut),calc(50% - var(--largura) / 2 + var(--gut)));transform:translateY(-50%);background:var(--bg-secao);font-weight:900;font-size:var(--t-rotulo);color:var(--acao-texto);border:1px solid var(--linha-forte);border-radius:var(--r-controle);padding:2px var(--e1);font-variant-numeric:tabular-nums;line-height:1.5}
-      .painel-barra h2{font-size:var(--t-h2);letter-spacing:-.02em;text-wrap:balance}
+      .painel-barra h2{font-size:var(--t-h2);letter-spacing:0;text-wrap:balance}
       .pt{color:var(--acao-texto)}
       .painel-barra p{margin-left:auto;color:var(--tinta-2);font-size:var(--t-corpo);max-width:26em;text-align:right}
 
@@ -189,7 +190,7 @@
 
       /* FINAL: estrutura dominante = chamada única, centrada, fecha a página */
       .final{background:var(--superficie-2);border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);padding:var(--e8) 0;text-align:center}
-      .final h2{font-size:var(--t-h2-final);color:var(--tinta);max-width:18em;margin:0 auto;text-wrap:balance;line-height:1.2;letter-spacing:-.02em}
+      .final h2{font-size:var(--t-h2-final);color:var(--tinta);max-width:18em;margin:0 auto;text-wrap:balance;line-height:1.2;letter-spacing:0}
       .final p{margin:var(--e2) auto 0;color:var(--tinta-2);font-size:var(--t-h3);max-width:30em;line-height:1.55}
       .final .acao{margin-top:var(--e4);display:flex;justify-content:center}
       .final small{display:block;margin-top:14px;color:var(--tinta-3);font-size:var(--t-rotulo)}
