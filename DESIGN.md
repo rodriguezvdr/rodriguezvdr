@@ -363,3 +363,7 @@ No celular o hero ocupava a tela inteira e os Serviços só apareciam depois de 
 ## Atualização 06/12/2026 (noite, hero centralizado)
 
 O bloco de início foi centralizado (nome, título, bio, selos e botões no centro) e o espaço embaixo do hero foi apertado de 40px para 24px. O resto do site continua alinhado à esquerda.
+
+## Atualização 06/12/2026 (noite, reverte hero centralizado)
+
+O hero centralizado ficou estranho e foi revertido: volta o alinhamento à esquerda e o espaço de 40px embaixo do hero.
