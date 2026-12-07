@@ -323,3 +323,7 @@ O botão "Chamar no WhatsApp" do hero estava sozinho e estranho. Ao lado dele en
 ## Atualização 06/12/2026 (noite, botão Ver como funciona)
 
 O link "Ver como funciona" estava discreto demais e não parecia botão. Virou botão secundário: mesmo tamanho do botão do WhatsApp, fundo transparente, borda e texto azuis.
+
+## Atualização 06/12/2026 (noite, O que você ganha)
+
+O item "Feito para o celular" foi removido de "O que você ganha": era característica técnica, não resultado, e repetia a ideia do "Fácil de encontrar". A seção ficou com 3 itens.
