@@ -359,3 +359,7 @@ Os espaços entre as seções estavam grandes demais, principalmente no celular 
 ## Atualização 06/12/2026 (noite, hero no celular)
 
 No celular o hero ocupava a tela inteira e os Serviços só apareciam depois de rolar. No celular os dois botões agora ficam lado a lado (o secundário mostra só "Como funciona" para caber), o nome RODRIGUEZVDR ficou menor e o espaço embaixo do hero foi apertado, para o título "Serviços." e o começo dos cartões já aparecerem na primeira tela. A animação não mudou.
+
+## Atualização 06/12/2026 (noite, hero centralizado)
+
+O bloco de início foi centralizado (nome, título, bio, selos e botões no centro) e o espaço embaixo do hero foi apertado de 40px para 24px. O resto do site continua alinhado à esquerda.
