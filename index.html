@@ -128,7 +128,14 @@
 
       /* SERVIÇOS: estrutura dominante = especificação em duas colunas */
       .spec{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--linha);border-radius:var(--r-card);background:var(--superficie);overflow:hidden}
-      .spec-col{padding:var(--e3)}
+      .spec-col{padding:var(--e3);transition:background .25s var(--curva)}
+      .spec-col .serv-icone{transition:color .25s var(--curva)}
+      @media (hover:hover){
+        .spec-col:hover{background:var(--superficie-2)}
+        .spec-col:hover .serv-icone{color:var(--acao-texto)}
+      }
+      .spec-col:active{background:var(--superficie-2)}
+      .spec-col:active .serv-icone{color:var(--acao-texto)}
       .spec-col + .spec-col{border-left:1px solid var(--linha)}
       .spec-cab{padding-bottom:var(--e2);border-bottom:1px solid var(--linha)}
       .serv-icone{width:34px;height:34px;display:flex;align-items:center;justify-content:center;margin-bottom:14px;color:var(--tinta)}
@@ -150,7 +157,11 @@
 
       /* BENEFÍCIOS: estrutura dominante = extrato numerado em linhas */
       .razao{list-style:none;margin:0;padding:0}
-      .razao li{display:grid;grid-template-columns:24px 240px minmax(0,36em);gap:var(--e3);align-items:center;padding:22px 0;border-bottom:1px solid var(--linha)}
+      .razao li{display:grid;grid-template-columns:24px 240px minmax(0,36em);gap:var(--e3);align-items:center;padding:22px 0;border-bottom:1px solid var(--linha);transition:background .25s var(--curva)}
+      @media (hover:hover){
+        .razao li:hover{background:var(--superficie-2)}
+      }
+      .razao li:active{background:var(--superficie-2)}
       .razao li:first-child{padding-top:var(--e1)}.razao li:last-child{border-bottom:none;padding-bottom:0}
       .razao .n{font-weight:900;font-size:var(--t-h3);color:var(--acao-texto);font-variant-numeric:tabular-nums}
       .razao .ico{width:24px;height:24px}

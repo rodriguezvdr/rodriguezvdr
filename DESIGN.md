@@ -371,3 +371,7 @@ O hero centralizado ficou estranho e foi revertido: volta o alinhamento à esque
 ## Atualização 06/12/2026 (noite, espaço hero-Serviços)
 
 O espaço entre os botões do hero e o título "Serviços." ainda estava grande (40px + 40px = 80px). Apertado para 56px no total (24px embaixo do hero + 32px em cima do Serviços), sem ficar colado.
+
+## Atualização 06/12/2026 (noite, micro-interações)
+
+Micro-interações para o site responder ao visitante, sem mudar texto ou layout: nos Serviços, a coluna clareia o fundo e o ícone fica azul; nas linhas de "O que você ganha", destaque suave no fundo. Como a maioria usa o celular e celular não tem hover, o toque (:active) dá o mesmo destaque ao tocar; o hover só vale onde existe mouse.
