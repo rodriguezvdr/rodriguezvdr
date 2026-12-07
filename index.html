@@ -218,7 +218,7 @@
         html.anim .rv{opacity:0;translate:0 14px;transition:opacity .45s var(--curva),translate .45s var(--curva)}
         html.anim .rv.on{opacity:1;translate:0 0}
       }
-      @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn-whatsapp{transition:none}}
+      @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn-whatsapp{transition:none}.spec-lista{transition:none}}
       @media print{html.anim .rv{opacity:1;translate:none}}
 
       /* Celular: mesmo layout do desktop, só compacto (não empilha) */
@@ -256,8 +256,8 @@
         .spec-mais{display:flex;justify-content:space-between;align-items:center;width:100%;background:none;border:none;color:var(--acao-texto);font:inherit;font-weight:700;font-size:var(--t-corpo);text-align:left;padding:14px 0 0;cursor:pointer}
         .spec-mais::after{content:"\25BE";transition:transform .25s var(--curva)}
         .spec-col.aberto .spec-mais::after{transform:rotate(180deg)}
-        .spec-lista{display:none}
-        .spec-col.aberto .spec-lista{display:block}
+        .spec-lista{max-height:0;overflow:hidden;opacity:0;transition:max-height .35s var(--curva),opacity .3s var(--curva)}
+        .spec-col.aberto .spec-lista{max-height:640px;opacity:1}
         .serv-icone{margin-bottom:10px}
         .spec-cab p{line-height:1.5}
         .spec-lista li{gap:var(--e1);padding:14px 0}

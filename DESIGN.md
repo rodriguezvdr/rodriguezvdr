@@ -379,3 +379,7 @@ Micro-interações para o site responder ao visitante, sem mudar texto ou layout
 ## Atualização 06/12/2026 (noite, Serviços mais leves no celular)
 
 No celular os dois serviços ficavam lado a lado em colunas estreitas, com todo o texto à mostra. Agora, no celular, os serviços ficam um embaixo do outro e os itens de cada um ficam recolhidos atrás de um botão "Ver o que está incluído" (abre e fecha ao tocar). Nenhum texto foi cortado. No computador não mudou nada.
+
+## Atualização 06/12/2026 (noite, abertura suave dos Serviços)
+
+No celular, a lista de itens do serviço agora desce deslizando em 0,35s ao tocar em "Ver o que está incluído" e sobe suave ao fechar (a seta do botão já girava junto). Sem animação para quem prefere movimento reduzido.
