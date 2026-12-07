@@ -343,3 +343,7 @@ Os títulos das seções ("Como funciona.", "O que você ganha.", "Serviços.") 
 ## Atualização 06/12/2026 (noite, peso dos títulos 2)
 
 O título do hero ("Criação de sites e Google Meu Negócio") e os títulos dos serviços ainda estavam em 900 e pareciam fortes. Baixados para 700 também. Agora só o nome RODRIGUEZVDR continua em 900.
+
+## Atualização 06/12/2026 (noite, selos do hero)
+
+Os selos "Site profissional" e "Google Meu Negócio" do hero pareciam botões por causa da borda em formato de pílula. Perderam borda e fundo e ficaram só como texto, separados por um ponto azul. Os selos do Sobre continuam com a pílula, porque são links de verdade.

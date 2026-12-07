@@ -101,7 +101,8 @@
       .hero-link{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:var(--e2) var(--e4);border:1px solid var(--acao-texto);border-radius:var(--r-controle);background:transparent;color:var(--acao-texto);font-weight:700;font-size:var(--t-corpo);text-decoration:none}
       .hero-link:hover{background:var(--superficie-2)}
       .chips{display:flex;flex-wrap:wrap;gap:var(--e1);margin-top:var(--e2)}
-      .chips span{border:1px solid var(--linha-forte);border-radius:var(--r-pilula);padding:6px 12px;font-size:var(--t-rotulo);font-weight:600;color:var(--tinta-2)}
+      .chips span{font-size:var(--t-rotulo);font-weight:600;color:var(--tinta-2)}
+      .chips span + span::before{content:"\2022";color:var(--acao-texto);margin-right:var(--e1)}
 
       /* Demonstração: site + mapa com pin */
       .hero-visual{display:grid;grid-template-columns:1fr;max-width:620px;margin:0 auto;gap:var(--e2)}
