@@ -383,3 +383,7 @@ No celular os dois serviços ficavam lado a lado em colunas estreitas, com todo 
 ## Atualização 06/12/2026 (noite, abertura suave dos Serviços)
 
 No celular, a lista de itens do serviço agora desce deslizando em 0,35s ao tocar em "Ver o que está incluído" e sobe suave ao fechar (a seta do botão já girava junto). Sem animação para quem prefere movimento reduzido.
+
+## Atualização 06/12/2026 (noite, abertura ainda mais suave)
+
+A abertura estava brusca (0,35s com curva que arranca forte). Agora desliza em 0,6s com curva suave que desacelera no final, altura ajustada ao tamanho real da lista e os itens aparecem um depois do outro com fade leve. Sem animação para quem prefere movimento reduzido.
